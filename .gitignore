@@ -10,19 +10,19 @@ venv/
 __pycache__/
 *.pyc
 
-# Streamlit secrets
+# Streamlit
 .streamlit/secrets.toml
 
-# Salesforce CLI metadata
+# Salesforce CLI
 .sf/
 
 # Generated data
 data/processed/
 
-# Ignore PDFs by default to avoid uploading private documents
+# Local documents
 data/documents/*.pdf
 
-# IDE and OS files
+# IDE and OS
 .vscode/
 .DS_Store
 Thumbs.db
