@@ -19,11 +19,10 @@ __pycache__/
 # Generated data
 data/processed/
 
-# Company documents
-data/documents/sample.pdf
+# Local documents
+data/documents/*.pdf
 
 # IDE and OS
 .vscode/
 .DS_Store
 Thumbs.db
-data/documents/*.pdf
