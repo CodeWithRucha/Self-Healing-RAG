@@ -193,5 +193,5 @@ Using the sample PDF:
 
 To develop a practical GenAI-based system that improves the reliability of LLM responses by combining semantic retrieval, evidence-based generation, automatic verification, and self-healing retrieval.
 
-**Project:** Self-Healing RAG  
+**Project:** Self-Healing RAG
 **Domain:** Generative AI | LLM | RAG | NLP | Machine Learning
