@@ -4,6 +4,12 @@ An AI-powered PDF Question Answering System using Retrieval-Augmented Generation
 
 The system retrieves relevant information from uploaded PDF documents, generates answers using an LLM, verifies the answers against the retrieved context, and retries retrieval when the initial answer cannot be verified.
 
+## 🌐 Live Demo
+
+Try the deployed application:
+
+🚀 [Launch Self-Healing RAG](https://self-healing-rag-ctapppp45rynrtmmlwsqu72h.streamlit.app/)
+
 ## 🚀 Features
 
 - PDF document upload
